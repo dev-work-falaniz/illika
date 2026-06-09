@@ -1,0 +1,3 @@
+<?php
+return ['project-id-version'=>'Variation Swatches for WooCommerce 1.0.13','report-msgid-bugs-to'=>'https://wordpress.org/support/plugin/variation-swatches-woo','last-translator'=>'','language-team'=>'Español de Argentina','mime-version'=>'1.0','content-type'=>'text/plain; charset=UTF-8','content-transfer-encoding'=>'8bit','pot-creation-date'=>'2025-04-24T10:33:33+00:00','po-revision-date'=>'2026-02-24 00:12+0000','x-generator'=>'Loco https://localise.biz/','x-domain'=>'variation-swatches-woo
+','language'=>'es_AR','plural-forms'=>'nplurals=2; plural=n != 1;','x-loco-version'=>'2.8.1; wp-6.9.1; php-8.3.14','messages'=>[]];

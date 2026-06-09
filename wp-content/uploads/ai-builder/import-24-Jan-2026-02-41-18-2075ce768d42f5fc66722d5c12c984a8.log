@@ -1,0 +1,26 @@
+
+Started Import Process
+# System Details: 
+Debug Mode 		: Disabled
+Operating System 	: Darwin
+Software 		: Apache/2.4.62 (Unix) OpenSSL/1.1.1w mod_fastcgi/mod_fastcgi-SNAP-0910052141
+MySQL version 		: 8.0.40
+XML Reader 		: Yes
+PHP Version 		: 8.3.14
+PHP Max Input Vars 	: 1000
+PHP Max Post Size 	: 32M
+PHP Extension GD 	: Yes
+PHP Max Execution Time 	: 360
+Max Upload Size 	: 32 MB
+Memory Limit 		: Current memory limit 40M. We recommend setting memory to at least 64M.
+Timezone 		: America/Argentina/Buenos_Aires
+
+-----
+
+Importing Started! - 14:52:26 UTC
+---
+
+WHY IMPORT PROCESS CAN FAIL? READ THIS - 
+https://wpastra.com/docs/?p=1314&utm_source=demo-import-panel&utm_campaign=import-error&utm_medium=wp-dashboard
+
+---

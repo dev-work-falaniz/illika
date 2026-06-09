@@ -1,0 +1,2 @@
+<?php
+return ['project-id-version'=>'WooPayments 10.5.1','report-msgid-bugs-to'=>'https://wordpress.org/support/plugin/woocommerce-payments','pot-creation-date'=>'2026-02-10 17:15:18+00:00','mime-version'=>'1.0','content-type'=>'text/plain; charset=UTF-8','content-transfer-encoding'=>'8bit','po-revision-date'=>'2026-02-24 00:11+0000','last-translator'=>'','language-team'=>'Español de Argentina','x-generator'=>'Loco https://localise.biz/','language'=>'es_AR','plural-forms'=>'nplurals=2; plural=n != 1;','x-loco-version'=>'2.8.1; wp-6.9.1; php-8.3.14','messages'=>[]];

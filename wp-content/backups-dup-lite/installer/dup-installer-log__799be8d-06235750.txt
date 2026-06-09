@@ -1,0 +1,1413 @@
+********************************************************************************
+* DUPLICATOR LITE: Install-Log
+* STEP-0 START @ 01:39:09
+* NOTICE: Do NOT post to public sites or forums!!
+********************************************************************************
+PACKAGE INFO________ ORIGINAL SERVER                        |CURRENT SERVER
+OS__________________: Darwin                                |WINNT
+PHP VERSION_________: 8.3.14                                |8.3.1
+********************************************************************************
+CURRENT SERVER INFO
+PHP_________________: 8.3.1 | SAPI: apache2handler
+PHP MEMORY__________: 4294967296 | SUHOSIN: disabled
+ARCHITECTURE________: 64-bit
+SERVER______________: Apache/2.4.33 (Win64) OpenSSL/1.0.2u mod_fcgid/2.3.9 PHP/8.3.1
+DOC ROOT____________: "C:/MAMP/htdocs/illika"
+REQUEST URL_________: "http://localhost"
+********************************************************************************
+OVERWRITE PARAMS
+ *** FROM PACKAGE
+PARAM SET KEY[blogname]
+********************************************************************************
+MAINTENANCE MODE DISABLE
+INSTALLER INFO
+
+TEMPLATE____________: "base"
+SECURE MODE_________: "none"
+URL PLUGINS_________: http://localhost:8888/wp-content/plugins
+VALIDATE ON START___: "normal"
+PATH_NEW____________: "C:/MAMP/htdocs/illika"
+URL_NEW_____________: "http://localhost"
+********************************************************************************
+ARCHIVE INFO
+
+ARCHIVE NAME________: "C:/MAMP/htdocs/illika/20260604_illikadeluxe_conModo_[HASH]_20260606235750_archive.zip"
+ARCHIVE SIZE________: 150.85MB
+CREATED_____________: 2026-06-06 23:57:50
+WP VERSION__________: 7.0
+DUP VERSION_________: 1.5.16.1
+LICENSE_____________: Free version
+DB VERSION__________: 8.0.40
+DB FILE SIZE________: 25.13MB
+DB TABLES___________: 62
+DB ROWS_____________: 4831
+URL HOME____________: http://localhost:8888
+URL CORE____________: http://localhost:8888
+URL CONTENT_________: http://localhost:8888/wp-content
+URL UPLOAD__________: http://localhost:8888/wp-content/uploads
+URL PLUGINS_________: http://localhost:8888/wp-content/plugins
+URL MU PLUGINS______: http://localhost:8888/wp-content/mu-plugins
+URL THEMES__________: http://localhost:8888/wp-content/themes
+PATH HOME___________: /Applications/MAMP/htdocs/Ilika
+PATH ABS____________: /Applications/MAMP/htdocs/Ilika
+PATH WPCONFIG_______: /Applications/MAMP/htdocs/Ilika
+PATH WPCONTENT______: /Applications/MAMP/htdocs/Ilika/wp-content
+PATH UPLOADS________: /Applications/MAMP/htdocs/Ilika/wp-content/uploads
+PATH PLUGINS________: /Applications/MAMP/htdocs/Ilika/wp-content/plugins
+PATH MUPLUGINS______: /Applications/MAMP/htdocs/Ilika/wp-content/mu-plugins
+PATH THEMES_________: /Applications/MAMP/htdocs/Ilika/wp-content/themes
+
+SUBSITES
+SUBSITE [ID:   1] "localhost/"
+
+PLUGINS
+PLUGIN [SLUG:akismet/akismet.php                               ][ON:true ]  Akismet Anti-spam: Spam Protection
+PLUGIN [SLUG:woo-cart-abandonment-recovery/woo-cart-abandonment-recovery.php][ON:true ]  Cart Abandonment Recovery for WooCommerce
+PLUGIN [SLUG:cartflows/cartflows.php                           ][ON:false]  CartFlows
+PLUGIN [SLUG:child-theme-configurator/child-theme-configurator.php][ON:true ]  Child Theme Configurator
+PLUGIN [SLUG:duplicator/duplicator.php                         ][ON:true ]  Duplicator
+PLUGIN [SLUG:elementor/elementor.php                           ][ON:true ]  Elementor
+PLUGIN [SLUG:loco-translate/loco.php                           ][ON:true ]  Loco Translate
+PLUGIN [SLUG:modern-cart/modern-cart.php                       ][ON:true ]  Modern Cart Starter for WooCommerce
+PLUGIN [SLUG:astra-sites/astra-sites.php                       ][ON:true ]  Starter Templates
+PLUGIN [SLUG:header-footer-elementor/header-footer-elementor.php][ON:true ]  Ultimate Addons for Elementor (UAE)
+PLUGIN [SLUG:variation-swatches-woo/variation-swatches-woo.php ][ON:true ]  Variation Swatches for WooCommerce
+PLUGIN [SLUG:woocommerce/woocommerce.php                       ][ON:true ]  WooCommerce
+PLUGIN [SLUG:woocommerce-payments/woocommerce-payments.php     ][ON:false]  WooPayments
+PLUGIN [SLUG:wpforms-lite/wpforms.php                          ][ON:true ]  WPForms Lite
+PLUGIN [SLUG:wp-mail-smtp/wp_mail_smtp.php                     ][ON:true ]  WP Mail SMTP
+
+********************************************************************************
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\ctrls\ctrl.base.php:227][DELTA:   2.90836]  MESSAGE:END RENDER PAGE
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [sparam_s1] START
+AJAX ACTION [sparam_s1] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+STEP ACTION: "on-validate"
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\ctrls\ctrl.base.php:227][DELTA:   2.42174]  MESSAGE:END RENDER PAGE
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [validate] START
+START TEST "Archive Check" [CLASS: DUPX_Validation_test_archive_check]
+LOG-TIME[DELTA:   0.00032]  MESSAGE:TEST "Archive Check" RESULT: passed
+
+START TEST "Duplicator importer version" [CLASS: DUPX_Validation_test_importer_version]
+LOG-TIME[DELTA:   0.00002]  MESSAGE:TEST "Duplicator importer version" RESULT: skip
+
+START TEST "Overwrite Install" [CLASS: DUPX_Validation_test_owrinstall]
+LOG-TIME[DELTA:   0.00002]  MESSAGE:TEST "Overwrite Install" RESULT: skip
+
+START TEST "Recovery Point" [CLASS: DUPX_Validation_test_recovery]
+LOG-TIME[DELTA:   0.00002]  MESSAGE:TEST "Recovery Point" RESULT: skip
+
+START TEST "Package is Importable" [CLASS: DUPX_Validation_test_importable]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Package is Importable" RESULT: skip
+
+START TEST "REST API test" [CLASS: DUPX_Validation_test_rest_api]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "REST API test" RESULT: skip
+
+START TEST "Manual extraction detected" [CLASS: DUPX_Validation_test_manual_extraction]
+LOG-TIME[DELTA:   0.00002]  MESSAGE:TEST "Manual extraction detected" RESULT: good
+
+START TEST "Database Only" [CLASS: DUPX_Validation_test_dbonly_iswordpress]
+LOG-TIME[DELTA:   0.00002]  MESSAGE:TEST "Database Only" RESULT: skip
+
+START TEST "Package Age" [CLASS: DUPX_Validation_test_package_age]
+LOG-TIME[DELTA:   0.00008]  MESSAGE:TEST "Package Age" RESULT: good
+
+START TEST "Package Size" [CLASS: DUPX_Validation_test_package_size]
+LOG-TIME[DELTA:   0.00025]  MESSAGE:TEST "Package Size" RESULT: good
+
+START TEST "Replace PATHs in database" [CLASS: DUPX_Validation_test_replace_paths]
+LOG-TIME[DELTA:   0.00002]  MESSAGE:TEST "Replace PATHs in database" RESULT: skip
+
+START TEST "Managed hosting supported" [CLASS: DUPX_Validation_test_managed_supported]
+LOG-TIME[DELTA:   0.00030]  MESSAGE:TEST "Managed hosting supported" RESULT: skip
+
+START TEST "Siteground" [CLASS: DUPX_Validation_test_siteground]
+LOG-TIME[DELTA:   0.00020]  MESSAGE:TEST "Siteground" RESULT: skip
+
+START TEST "Addon Sites" [CLASS: DUPX_Validation_test_addon_sites]
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+LOG-TIME[DELTA:   0.08601]  MESSAGE:TEST "Addon Sites" RESULT: good
+
+START TEST "Wordfence" [CLASS: DUPX_Validation_test_wordfence]
+LOG-TIME[DELTA:   0.00047]  MESSAGE:TEST "Wordfence" RESULT: good
+
+START TEST "Table prefix of managed hosting" [CLASS: DUPX_Validation_test_managed_tprefix]
+LOG-TIME[DELTA:   0.00013]  MESSAGE:TEST "Table prefix of managed hosting" RESULT: skip
+
+START TEST "PHP Version Mismatch" [CLASS: DUPX_Validation_test_php_version]
+LOG-TIME[DELTA:   0.00002]  MESSAGE:TEST "PHP Version Mismatch" RESULT: good
+
+START TEST "PHP Open Base" [CLASS: DUPX_Validation_test_open_basedir]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "PHP Open Base" RESULT: good
+
+START TEST "PHP Memory Limit" [CLASS: DUPX_Validation_test_memory_limit]
+LOG-TIME[DELTA:   0.00002]  MESSAGE:TEST "PHP Memory Limit" RESULT: good
+
+START TEST "PHP Extensions" [CLASS: DUPX_Validation_test_extensions]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "PHP Extensions" RESULT: good
+
+START TEST "PHP Mysqli" [CLASS: DUPX_Validation_test_mysql_connect]
+LOG-TIME[DELTA:   0.00008]  MESSAGE:TEST "PHP Mysqli" RESULT: passed
+
+START TEST "PHP Tokenizer" [CLASS: DUPX_Validation_test_tokenizer]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "PHP Tokenizer" RESULT: passed
+
+START TEST "PHP Timeout" [CLASS: DUPX_Validation_test_timeout]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "PHP Timeout" RESULT: good
+
+START TEST "Disk Space" [CLASS: DUPX_Validation_test_disk_space]
+LOG-TIME[DELTA:   0.01523]  MESSAGE:TEST "Disk Space" RESULT: good
+
+START TEST "Permissions: General" [CLASS: DUPX_Validation_test_iswritable]
+LOG-TIME[DELTA:   0.06151]  MESSAGE:TEST "Permissions: General" RESULT: passed
+
+START TEST "Permissions: Configs Files " [CLASS: DUPX_Validation_test_iswritable_configs]
+LOG-TIME[DELTA:   0.00074]  MESSAGE:TEST "Permissions: Configs Files " RESULT: passed
+
+START TEST "Host Name" [CLASS: DUPX_Validation_test_db_host_name]
+LOG-TIME[DELTA:   0.00004]  MESSAGE:TEST "Host Name" RESULT: passed
+
+START TEST "Host Connection" [CLASS: DUPX_Validation_test_db_connection]
+LOG-TIME[DELTA:   0.00149]  MESSAGE:TEST "Host Connection" RESULT: passed
+
+START TEST "Database Version" [CLASS: DUPX_Validation_test_db_version]
+LOG-TIME[DELTA:   0.00375]  MESSAGE:TEST "Database Version" RESULT: soft warning
+
+START TEST "Create New Database" [CLASS: DUPX_Validation_test_db_create]
+LOG-TIME[DELTA:   0.00002]  MESSAGE:TEST "Create New Database" RESULT: skip
+
+START TEST "Database Engine Support" [CLASS: DUPX_Validation_test_db_supported_engine]
+LOG-TIME[DELTA:   0.00030]  MESSAGE:TEST "Database Engine Support" RESULT: passed
+
+START TEST "Database GTID Mode" [CLASS: DUPX_Validation_test_db_gtid_mode]
+LOG-TIME[DELTA:   0.00016]  MESSAGE:TEST "Database GTID Mode" RESULT: passed
+
+START TEST "Privileges: User Visibility" [CLASS: DUPX_Validation_test_db_visibility]
+LOG-TIME[DELTA:   0.00022]  MESSAGE:TEST "Privileges: User Visibility" RESULT: passed
+
+START TEST "Manual Table Check" [CLASS: DUPX_Validation_test_db_manual_tabels_count]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Manual Table Check" RESULT: skip
+
+START TEST "Multiple WordPress Installs" [CLASS: DUPX_Validation_test_db_multiple_wp_installs]
+LOG-TIME[DELTA:   0.00635]  MESSAGE:TEST "Multiple WordPress Installs" RESULT: passed
+
+START TEST "Privileges: User Resources" [CLASS: DUPX_Validation_test_db_user_resources]
+LOG-TIME[DELTA:   0.00117]  MESSAGE:TEST "Privileges: User Resources" RESULT: passed
+
+START TEST "Privileges: User Table Access" [CLASS: DUPX_Validation_test_db_user_perms]
+LOG-TIME[DELTA:   0.09062]  MESSAGE:TEST "Privileges: User Table Access" RESULT: passed
+
+START TEST "Privileges: 'Show Variables' Query" [CLASS: DUPX_Validation_test_db_custom_queries]
+LOG-TIME[DELTA:   0.00176]  MESSAGE:TEST "Privileges: 'Show Variables' Query" RESULT: passed
+
+START TEST "Source Database Triggers" [CLASS: DUPX_Validation_test_db_triggers]
+LOG-TIME[DELTA:   0.00002]  MESSAGE:TEST "Source Database Triggers" RESULT: passed
+
+START TEST "Character Set and Collation Support" [CLASS: DUPX_Validation_test_db_supported_default_charset]
+LOG-TIME[DELTA:   0.00099]  MESSAGE:TEST "Character Set and Collation Support" RESULT: passed
+
+START TEST "Character Set and  Collation Capability" [CLASS: DUPX_Validation_test_db_supported_charset]
+LOG-TIME[DELTA:   0.00006]  MESSAGE:TEST "Character Set and  Collation Capability" RESULT: passed
+
+START TEST "Tables Case Sensitivity" [CLASS: DUPX_Validation_test_db_case_sensitive_tables]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Tables Case Sensitivity" RESULT: skip
+
+START TEST "Tables Flagged for Removal or Backup" [CLASS: DUPX_Validation_test_db_affected_tables]
+LOG-TIME[DELTA:   0.00750]  MESSAGE:TEST "Tables Flagged for Removal or Backup" RESULT: soft warning
+
+START TEST "Prefix too long" [CLASS: DUPX_Validation_test_db_prefix_too_long]
+LOG-TIME[DELTA:   0.00018]  MESSAGE:TEST "Prefix too long" RESULT: passed
+
+START TEST "Database cleanup" [CLASS: DUPX_Validation_test_db_cleanup]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Database cleanup" RESULT: skip
+
+
+CTRL PARAMS AFTER VALIDATION
+AJAX ACTION [validate] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [proceed_confirm_dialog] START
+AJAX ACTION [proceed_confirm_dialog] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [sparam_s1] START
+AJAX ACTION [sparam_s1] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+INITIALIZE FILTERS
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+********************************************************************************
+* DUPLICATOR LITE: Install-Log
+* STEP-1 START @ 01:42:31
+* NOTICE: Do NOT post to public sites or forums!!
+********************************************************************************
+USER INPUTS
+INSTALL TYPE________: single site
+BLOG NAME___________: "Illika Deluxe"
+HOME URL NEW________: "http://localhost"
+SITE URL NEW________: "http://localhost"
+CONTENT URL NEW_____: "http://localhost/wp-content"
+UPLOAD URL NEW______: "http://localhost/wp-content/uploads"
+PLUGINS URL NEW_____: "http://localhost/wp-content/plugins"
+MUPLUGINS URL NEW___: "http://localhost/wp-content/mu-plugins"
+HOME PATH NEW_______: "C:/MAMP/htdocs/illika"
+SITE PATH NEW_______: "C:/MAMP/htdocs/illika"
+CONTENT PATH NEW____: "C:/MAMP/htdocs/illika/wp-content"
+UPLOAD PATH NEW_____: "C:/MAMP/htdocs/illika/wp-content/uploads"
+PLUGINS PATH NEW____: "C:/MAMP/htdocs/illika/wp-content/plugins"
+MUPLUGINS PATH NEW__: "C:/MAMP/htdocs/illika/wp-content/mu-plugins"
+ARCHIVE ACTION______: "donothing"
+SKIP WP FILES_______: "none"
+ARCHIVE ENGINE______: "ziparchivechunking"
+SET DIR PERMS_______: false
+DIR PERMS VALUE_____: 0755
+SET FILE PERMS______: false
+FILE PERMS VALUE____: 0644
+SAFE MODE___________: 0
+LOGGING_____________: 1
+ZIP THROTTLING______: false
+WP CONFIG___________: "modify"
+HTACCESS CONFIG_____: "new"
+OTHER CONFIG________: "new"
+FILE TIME___________: "current"
+********************************************************************************
+
+REMOVE FILTERS
+	DIR : "C:/MAMP/htdocs/illika/dup-installer"
+	FILE: "C:/MAMP/htdocs/illika/20260604_illikadeluxe_conModo_[HASH]_20260606235750_installer-backup.php"
+	FILE: "C:/MAMP/htdocs/illika/20260604_illikadeluxe_conModo_[HASH]_20260606235750_archive.zip"
+	FILE: "C:/MAMP/htdocs/illika/installer.php"
+	FILE: "C:/MAMP/htdocs/illika/dup-installer-bootlog__799be8d-06235750.txt"
+EXTRACTION FILTERS
+	DIR : "dup-installer"
+	FILE: "20260604_illikadeluxe_conModo_[HASH]_20260606235750_installer-backup.php"
+--------------------------------------
+
+
+EXTRACTION: ZIP CHUNKING >>> START
+MAINTENANCE MODE ENABLE
+BEFORE EXTRACION ACTIONS
+
+*** RESET CONFIG FILES IN CURRENT HOSTING >>> START
+
+*** RESET CONFIG FILES IN CURRENT HOSTING >>> END
+MAINTENANCE MODE ENABLE
+
+*** CREATE FOLDER AND PERMISSION PREPARE
+FOLDER PREPARE DONE
+ARCHIVE OFFSET 0
+CHUNK COMPLETE - RUNTIME: 5.0095 sec. - Files processed: 2,164 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 2164
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0235 sec. - Files processed: 5,093 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 5093
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0307 sec. - Files processed: 6,042 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 6042
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0301 sec. - Files processed: 7,063 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 7063
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0334 sec. - Files processed: 8,065 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 8065
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0329 sec. - Files processed: 8,765 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 8765
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.1023 sec. - Files processed: 9,212 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 9212
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0254 sec. - Files processed: 9,642 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 9642
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0425 sec. - Files processed: 10,294 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 10294
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0315 sec. - Files processed: 10,932 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 10932
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0286 sec. - Files processed: 11,933 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 11933
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0302 sec. - Files processed: 13,005 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 13005
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0274 sec. - Files processed: 14,129 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 14129
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0332 sec. - Files processed: 15,202 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 15202
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0298 sec. - Files processed: 16,037 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 16037
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0319 sec. - Files processed: 16,964 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 16964
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0375 sec. - Files processed: 17,763 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 17763
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0271 sec. - Files processed: 18,559 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 18559
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0312 sec. - Files processed: 19,477 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 19477
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0268 sec. - Files processed: 20,450 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 20450
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0347 sec. - Files processed: 21,431 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 21431
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0324 sec. - Files processed: 22,341 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 22341
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0366 sec. - Files processed: 23,219 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 23219
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0219 sec. - Files processed: 24,170 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 24170
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0251 sec. - Files processed: 25,203 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 25203
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0294 sec. - Files processed: 26,197 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 26197
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0304 sec. - Files processed: 27,249 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 27249
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0267 sec. - Files processed: 28,102 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 28102
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0367 sec. - Files processed: 28,905 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 28905
+--------------------------------------
+PATHS MAPPING : "C:/MAMP/htdocs/illika"
+--------------------------------------
+FILE EXTRACTION: done processing last file in list of 30174
+
+EXTRACTION: ZIP CHUNKING >>> DONE
+
+EXTRACTION COMPLETE @ 01:45:47 - RUNTIME: 195.9818 sec. - Files processed: 29,568 of 29,568
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [dbinstall] START
+ADD PREFIX META MAP ID 0 illide_
+
+
+
+********************************************************************************
+* DUPLICATOR LITE: INSTALL-LOG
+* STEP-2 START @ 01:45:50
+* NOTICE: Do NOT post to public sites or forums!!
+********************************************************************************
+USER INPUTS
+DB ENGINE___________: "chunk"
+VIEW MODE___________: "basic"
+DB ACTION___________: "empty"
+DB HOST_____________: "**OBSCURED**"
+DB NAME_____________: "**OBSCURED**"
+DB PASS_____________: "**OBSCURED**"
+DB PORT_____________: "**OBSCURED**"
+USER MODE___________: "overwrite"
+TABLE PREFIX________: "illide_"
+MYSQL MODE__________: "DEFAULT"
+MYSQL MODE OPTS_____: ""
+CHARSET_____________: "utf8mb4"
+COLLATE_____________: ""
+CUNKING_____________: true
+VIEW CREATION_______: true
+STORED PROCEDURE____: true
+FUNCTIONS___________: true
+REMOVE DEFINER______: false
+SPLIT CREATES_______: true
+--------------------------------------
+TABLES
+--------------------------------------
+TABLE "illide_actionscheduler_actions"__________________[ROWS:     135] [EXTRACT|REPLACE] [INST NAME: illide_actionscheduler_actions]
+TABLE "illide_actionscheduler_claims"___________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_actionscheduler_claims]
+TABLE "illide_actionscheduler_groups"___________________[ROWS:      14] [EXTRACT|REPLACE] [INST NAME: illide_actionscheduler_groups]
+TABLE "illide_actionscheduler_logs"_____________________[ROWS:     353] [EXTRACT|REPLACE] [INST NAME: illide_actionscheduler_logs]
+TABLE "illide_cartflows_ca_cart_abandonment"____________[ROWS:       3] [EXTRACT|REPLACE] [INST NAME: illide_cartflows_ca_cart_abandonment]
+TABLE "illide_cartflows_ca_email_history"_______________[ROWS:       9] [EXTRACT|REPLACE] [INST NAME: illide_cartflows_ca_email_history]
+TABLE "illide_cartflows_ca_email_templates"_____________[ROWS:       3] [EXTRACT|REPLACE] [INST NAME: illide_cartflows_ca_email_templates]
+TABLE "illide_cartflows_ca_email_templates_meta"________[ROWS:      27] [EXTRACT|REPLACE] [INST NAME: illide_cartflows_ca_email_templates_meta]
+TABLE "illide_commentmeta"______________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_commentmeta]
+TABLE "illide_comments"_________________________________[ROWS:       1] [EXTRACT|REPLACE] [INST NAME: illide_comments]
+TABLE "illide_duplicator_packages"______________________[ROWS:       1] [EXTRACT|REPLACE] [INST NAME: illide_duplicator_packages]
+TABLE "illide_e_events"_________________________________[ROWS:      12] [EXTRACT|REPLACE] [INST NAME: illide_e_events]
+TABLE "illide_links"____________________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_links]
+TABLE "illide_options"__________________________________[ROWS:     781] [EXTRACT|REPLACE] [INST NAME: illide_options]
+TABLE "illide_postmeta"_________________________________[ROWS:    2782] [EXTRACT|REPLACE] [INST NAME: illide_postmeta]
+TABLE "illide_posts"____________________________________[ROWS:     400] [EXTRACT|REPLACE] [INST NAME: illide_posts]
+TABLE "illide_term_relationships"_______________________[ROWS:      54] [EXTRACT|REPLACE] [INST NAME: illide_term_relationships]
+TABLE "illide_term_taxonomy"____________________________[ROWS:      36] [EXTRACT|REPLACE] [INST NAME: illide_term_taxonomy]
+TABLE "illide_termmeta"_________________________________[ROWS:      26] [EXTRACT|REPLACE] [INST NAME: illide_termmeta]
+TABLE "illide_terms"____________________________________[ROWS:      36] [EXTRACT|REPLACE] [INST NAME: illide_terms]
+TABLE "illide_usermeta"_________________________________[ROWS:      44] [EXTRACT|REPLACE] [INST NAME: illide_usermeta]
+TABLE "illide_users"____________________________________[ROWS:       1] [EXTRACT|REPLACE] [INST NAME: illide_users]
+TABLE "illide_wc_admin_note_actions"____________________[ROWS:      91] [EXTRACT|REPLACE] [INST NAME: illide_wc_admin_note_actions]
+TABLE "illide_wc_admin_notes"___________________________[ROWS:      65] [EXTRACT|REPLACE] [INST NAME: illide_wc_admin_notes]
+TABLE "illide_wc_category_lookup"_______________________[ROWS:       4] [EXTRACT|REPLACE] [INST NAME: illide_wc_category_lookup]
+TABLE "illide_wc_customer_lookup"_______________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_wc_customer_lookup]
+TABLE "illide_wc_download_log"__________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_wc_download_log]
+TABLE "illide_wc_order_addresses"_______________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_wc_order_addresses]
+TABLE "illide_wc_order_coupon_lookup"___________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_wc_order_coupon_lookup]
+TABLE "illide_wc_order_operational_data"________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_wc_order_operational_data]
+TABLE "illide_wc_order_product_lookup"__________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_wc_order_product_lookup]
+TABLE "illide_wc_order_stats"___________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_wc_order_stats]
+TABLE "illide_wc_order_tax_lookup"______________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_wc_order_tax_lookup]
+TABLE "illide_wc_orders"________________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_wc_orders]
+TABLE "illide_wc_orders_meta"___________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_wc_orders_meta]
+TABLE "illide_wc_product_attributes_lookup"_____________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_wc_product_attributes_lookup]
+TABLE "illide_wc_product_download_directories"__________[ROWS:       2] [EXTRACT|REPLACE] [INST NAME: illide_wc_product_download_directories]
+TABLE "illide_wc_product_meta_lookup"___________________[ROWS:      11] [EXTRACT|REPLACE] [INST NAME: illide_wc_product_meta_lookup]
+TABLE "illide_wc_rate_limits"___________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_wc_rate_limits]
+TABLE "illide_wc_reserved_stock"________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_wc_reserved_stock]
+TABLE "illide_wc_tax_rate_classes"______________________[ROWS:       2] [EXTRACT|REPLACE] [INST NAME: illide_wc_tax_rate_classes]
+TABLE "illide_wc_webhooks"______________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_wc_webhooks]
+TABLE "illide_woocommerce_api_keys"_____________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_woocommerce_api_keys]
+TABLE "illide_woocommerce_attribute_taxonomies"_________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_woocommerce_attribute_taxonomies]
+TABLE "illide_woocommerce_downloadable_product_permissions"[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_woocommerce_downloadable_product_permissions]
+TABLE "illide_woocommerce_log"__________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_woocommerce_log]
+TABLE "illide_woocommerce_order_itemmeta"_______________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_woocommerce_order_itemmeta]
+TABLE "illide_woocommerce_order_items"__________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_woocommerce_order_items]
+TABLE "illide_woocommerce_payment_tokenmeta"____________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_woocommerce_payment_tokenmeta]
+TABLE "illide_woocommerce_payment_tokens"_______________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_woocommerce_payment_tokens]
+TABLE "illide_woocommerce_sessions"_____________________[ROWS:       3] [EXTRACT|REPLACE] [INST NAME: illide_woocommerce_sessions]
+TABLE "illide_woocommerce_shipping_zone_locations"______[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_woocommerce_shipping_zone_locations]
+TABLE "illide_woocommerce_shipping_zone_methods"________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_woocommerce_shipping_zone_methods]
+TABLE "illide_woocommerce_shipping_zones"_______________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_woocommerce_shipping_zones]
+TABLE "illide_woocommerce_tax_rate_locations"___________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_woocommerce_tax_rate_locations]
+TABLE "illide_woocommerce_tax_rates"____________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_woocommerce_tax_rates]
+TABLE "illide_wpforms_logs"_____________________________[ROWS:       7] [EXTRACT|REPLACE] [INST NAME: illide_wpforms_logs]
+TABLE "illide_wpforms_payment_meta"_____________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_wpforms_payment_meta]
+TABLE "illide_wpforms_payments"_________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_wpforms_payments]
+TABLE "illide_wpforms_tasks_meta"_______________________[ROWS:       6] [EXTRACT|REPLACE] [INST NAME: illide_wpforms_tasks_meta]
+TABLE "illide_wpmailsmtp_debug_events"__________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_wpmailsmtp_debug_events]
+TABLE "illide_wpmailsmtp_tasks_meta"____________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: illide_wpmailsmtp_tasks_meta]
+********************************************************************************
+
+--------------------------------------
+DATABASE-ENVIRONMENT
+--------------------------------------
+MYSQL VERSION:	This Server: 5.7.24 -- Build Server: 8.0.40
+FILE SIZE:	dup-database__[HASH].sql (14.96MB)
+TIMEOUT:	5000
+MAXPACK:	1048576
+SQLMODE-GLOBAL:	ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION
+SQLMODE-SESSION:NO_AUTO_VALUE_ON_ZERO
+DROP ALL TABLES
+DROP TABLE illide_actionscheduler_actions
+DROP TABLE illide_actionscheduler_claims
+DROP TABLE illide_actionscheduler_groups
+DROP TABLE illide_actionscheduler_logs
+DROP TABLE illide_cartflows_ca_cart_abandonment
+DROP TABLE illide_cartflows_ca_email_history
+DROP TABLE illide_cartflows_ca_email_templates
+DROP TABLE illide_cartflows_ca_email_templates_meta
+DROP TABLE illide_commentmeta
+DROP TABLE illide_comments
+DROP TABLE illide_duplicator_packages
+DROP TABLE illide_e_events
+DROP TABLE illide_links
+DROP TABLE illide_options
+DROP TABLE illide_postmeta
+DROP TABLE illide_posts
+DROP TABLE illide_term_relationships
+DROP TABLE illide_term_taxonomy
+DROP TABLE illide_termmeta
+DROP TABLE illide_terms
+DROP TABLE illide_usermeta
+DROP TABLE illide_users
+DROP TABLE illide_wc_admin_note_actions
+DROP TABLE illide_wc_admin_notes
+DROP TABLE illide_wc_category_lookup
+DROP TABLE illide_wc_customer_lookup
+DROP TABLE illide_wc_download_log
+DROP TABLE illide_wc_order_addresses
+DROP TABLE illide_wc_order_coupon_lookup
+DROP TABLE illide_wc_order_operational_data
+DROP TABLE illide_wc_order_product_lookup
+DROP TABLE illide_wc_order_stats
+DROP TABLE illide_wc_order_tax_lookup
+DROP TABLE illide_wc_orders
+DROP TABLE illide_wc_orders_meta
+DROP TABLE illide_wc_product_attributes_lookup
+DROP TABLE illide_wc_product_download_directories
+DROP TABLE illide_wc_product_meta_lookup
+DROP TABLE illide_wc_rate_limits
+DROP TABLE illide_wc_reserved_stock
+DROP TABLE illide_wc_tax_rate_classes
+DROP TABLE illide_wc_webhooks
+DROP TABLE illide_woocommerce_api_keys
+DROP TABLE illide_woocommerce_attribute_taxonomies
+DROP TABLE illide_woocommerce_downloadable_product_permissions
+DROP TABLE illide_woocommerce_log
+DROP TABLE illide_woocommerce_order_itemmeta
+DROP TABLE illide_woocommerce_order_items
+DROP TABLE illide_woocommerce_payment_tokenmeta
+DROP TABLE illide_woocommerce_payment_tokens
+DROP TABLE illide_woocommerce_sessions
+DROP TABLE illide_woocommerce_shipping_zone_locations
+DROP TABLE illide_woocommerce_shipping_zone_methods
+DROP TABLE illide_woocommerce_shipping_zones
+DROP TABLE illide_woocommerce_tax_rate_locations
+DROP TABLE illide_woocommerce_tax_rates
+DROP TABLE illide_wpforms_logs
+DROP TABLE illide_wpforms_payment_meta
+DROP TABLE illide_wpforms_payments
+DROP TABLE illide_wpforms_tasks_meta
+DROP TABLE illide_wpmailsmtp_debug_events
+DROP TABLE illide_wpmailsmtp_tasks_meta
+--------------------------------------
+DATABASE RESULTS
+--------------------------------------
+QUERY FIXES
+GLOBAL RULES ADDED: PROC AND VIEWS
+
+QUERY FIXES GLOBAL RULES
+	SEARCH  => /^(\s*(?:\/\*!\d+\s)?\s*(?:CREATE.+)?DEFINER\s*=)([^\*\s]+)(.*)$/m
+	REPLACE => $1`root`@`localhost`$3
+
+	SEARCH  => /^(\s*CREATE.+(?:PROCEDURE|FUNCTION)[\s\S]*)(BEGIN)([\s\S]*)$/
+	REPLACE => $1SQL SECURITY INVOKER
+$2$3
+
+--------------------------------------
+** DATABASE CHUNK install start
+--------------------------------------
+DATABASE CHUNK SEEK POSITION: 0
+Auto Commit set to false successfully
+NO TABLE TO SKIP
+DATABASE CHUNK: CREATION TABLE MARKER FOUND
+Auto Commit set to true successfully
+--------------------------------------
+** DATABASE CHUNK install end
+--------------------------------------
+AJAX ACTION [dbinstall] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [dbinstall] START
+--------------------------------------
+** DATABASE CHUNK install start
+--------------------------------------
+DATABASE CHUNK SEEK POSITION: 2530210
+Auto Commit set to false successfully
+NO TABLE TO SKIP
+Auto Commit set to true successfully
+--------------------------------------
+** DATABASE CHUNK install end
+--------------------------------------
+ERRORS FOUND:	0
+DROPPED TABLES:	62
+RENAMED TABLES:	0
+QUERIES RAN:	4976
+
+TABLES ROWS IN DATABASE AFTER EXTRACTION
+
+TABLE "illide_actionscheduler_actions"__________________[ROWS:   135]
+TABLE "illide_actionscheduler_claims"___________________[ROWS:     0]
+TABLE "illide_actionscheduler_groups"___________________[ROWS:    14]
+TABLE "illide_actionscheduler_logs"_____________________[ROWS:   353]
+TABLE "illide_cartflows_ca_cart_abandonment"____________[ROWS:     3]
+TABLE "illide_cartflows_ca_email_history"_______________[ROWS:     9]
+TABLE "illide_cartflows_ca_email_templates"_____________[ROWS:     3]
+TABLE "illide_cartflows_ca_email_templates_meta"________[ROWS:    27]
+TABLE "illide_commentmeta"______________________________[ROWS:     0]
+TABLE "illide_comments"_________________________________[ROWS:     1]
+TABLE "illide_duplicator_packages"______________________[ROWS:     1]
+TABLE "illide_e_events"_________________________________[ROWS:    12]
+TABLE "illide_links"____________________________________[ROWS:     0]
+TABLE "illide_options"__________________________________[ROWS:   781]
+TABLE "illide_postmeta"_________________________________[ROWS:  2782]
+TABLE "illide_posts"____________________________________[ROWS:   400]
+TABLE "illide_term_relationships"_______________________[ROWS:    54]
+TABLE "illide_term_taxonomy"____________________________[ROWS:    36]
+TABLE "illide_termmeta"_________________________________[ROWS:    26]
+TABLE "illide_terms"____________________________________[ROWS:    36]
+TABLE "illide_usermeta"_________________________________[ROWS:    44]
+TABLE "illide_users"____________________________________[ROWS:     1]
+TABLE "illide_wc_admin_note_actions"____________________[ROWS:    91]
+TABLE "illide_wc_admin_notes"___________________________[ROWS:    65]
+TABLE "illide_wc_category_lookup"_______________________[ROWS:     4]
+TABLE "illide_wc_customer_lookup"_______________________[ROWS:     0]
+TABLE "illide_wc_download_log"__________________________[ROWS:     0]
+TABLE "illide_wc_order_addresses"_______________________[ROWS:     0]
+TABLE "illide_wc_order_coupon_lookup"___________________[ROWS:     0]
+TABLE "illide_wc_order_operational_data"________________[ROWS:     0]
+TABLE "illide_wc_order_product_lookup"__________________[ROWS:     0]
+TABLE "illide_wc_order_stats"___________________________[ROWS:     0]
+TABLE "illide_wc_order_tax_lookup"______________________[ROWS:     0]
+TABLE "illide_wc_orders"________________________________[ROWS:     0]
+TABLE "illide_wc_orders_meta"___________________________[ROWS:     0]
+TABLE "illide_wc_product_attributes_lookup"_____________[ROWS:     0]
+TABLE "illide_wc_product_download_directories"__________[ROWS:     2]
+TABLE "illide_wc_product_meta_lookup"___________________[ROWS:    11]
+TABLE "illide_wc_rate_limits"___________________________[ROWS:     0]
+TABLE "illide_wc_reserved_stock"________________________[ROWS:     0]
+TABLE "illide_wc_tax_rate_classes"______________________[ROWS:     2]
+TABLE "illide_wc_webhooks"______________________________[ROWS:     0]
+TABLE "illide_woocommerce_api_keys"_____________________[ROWS:     0]
+TABLE "illide_woocommerce_attribute_taxonomies"_________[ROWS:     0]
+TABLE "illide_woocommerce_downloadable_product_permissions"[ROWS:     0]
+TABLE "illide_woocommerce_log"__________________________[ROWS:     0]
+TABLE "illide_woocommerce_order_itemmeta"_______________[ROWS:     0]
+TABLE "illide_woocommerce_order_items"__________________[ROWS:     0]
+TABLE "illide_woocommerce_payment_tokenmeta"____________[ROWS:     0]
+TABLE "illide_woocommerce_payment_tokens"_______________[ROWS:     0]
+TABLE "illide_woocommerce_sessions"_____________________[ROWS:     3]
+TABLE "illide_woocommerce_shipping_zone_locations"______[ROWS:     0]
+TABLE "illide_woocommerce_shipping_zone_methods"________[ROWS:     0]
+TABLE "illide_woocommerce_shipping_zones"_______________[ROWS:     0]
+TABLE "illide_woocommerce_tax_rate_locations"___________[ROWS:     0]
+TABLE "illide_woocommerce_tax_rates"____________________[ROWS:     0]
+TABLE "illide_wpforms_logs"_____________________________[ROWS:     7]
+TABLE "illide_wpforms_payment_meta"_____________________[ROWS:     0]
+TABLE "illide_wpforms_payments"_________________________[ROWS:     0]
+TABLE "illide_wpforms_tasks_meta"_______________________[ROWS:     6]
+TABLE "illide_wpmailsmtp_debug_events"__________________[ROWS:     0]
+TABLE "illide_wpmailsmtp_tasks_meta"____________________[ROWS:     0]
+
+INSERT DATA RUNTIME: 10.8385 sec.
+STEP-2 COMPLETE @ 01:46:01 - RUNTIME: 10.8392 sec.
+AJAX ACTION [dbinstall] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [webupdate] START
+
+====================================
+SET SEARCH AND REPLACE LIST INSTALL TYPE single site
+====================================
+SEARCH ITEM[T:path |P:12] SEARCH: /Applications/MAMP/htdocs/Ilika REPLACE: C:/MAMP/htdocs/illika [SCOPE: ALL]
+SEARCH ITEM[T:urlnd|P:12] SEARCH: http://localhost:8888 REPLACE: http://localhost [SCOPE: ALL]
+CHUNK LOAD DATA: IS NULL 
+CHUNK ACTION: CURRENT [start][][]
+
+
+********************************************************************************
+DUPLICATOR LITE: INSTALL-LOG
+STEP-3 START @ 01:46:02
+NOTICE: Do NOT post to public sites or forums
+********************************************************************************
+CHARSET SERVER:	"utf8mb4"
+CHARSET CLIENT:	"utf8mb4"
+********************************************************************************
+OPTIONS:
+SKIP PATH REPLACE_____: false
+DISALLOW_FILE_EDIT____: [value = ], [inWpConfig = ]
+DISALLOW_FILE_MODS____: [value = ], [inWpConfig = ]
+AUTOSAVE_INTERVAL_____: [value = 60], [inWpConfig = ]
+WP_POST_REVISIONS_____: [value = 1], [inWpConfig = ]
+FORCE_SSL_ADMIN_______: [value = ], [inWpConfig = ]
+WP_AUTO_UPDATE_CORE___: [value = false], [inWpConfig = ]
+WP_CACHE______________: [value = ], [inWpConfig = ]
+WPCACHEHOME___________: [value = /], [inWpConfig = ]
+WP_DEBUG______________: [value = ], [inWpConfig = 1]
+WP_DEBUG_LOG__________: [value = ], [inWpConfig = ]
+WP_DEBUG_DISPLAY______: [value = 1], [inWpConfig = ]
+WP_DISABLE_FATAL_ERROR_HANDLER: [value = ], [inWpConfig = ]
+SCRIPT_DEBUG__________: [value = ], [inWpConfig = ]
+CONCATENATE_SCRIPTS___: [value = ], [inWpConfig = ]
+SAVEQUERIES___________: [value = ], [inWpConfig = ]
+ALTERNATE_WP_CRON_____: [value = ], [inWpConfig = ]
+DISABLE_WP_CRON_______: [value = ], [inWpConfig = ]
+WP_CRON_LOCK_TIMEOUT__: [value = 60], [inWpConfig = ]
+COOKIE_DOMAIN_________: [value = ], [inWpConfig = ]
+WP_MEMORY_LIMIT_______: [value = 40M], [inWpConfig = ]
+WP_MAX_MEMORY_LIMIT___: [value = 256M], [inWpConfig = ]
+WP_TEMP_DIR___________: [value = ], [inWpConfig = ]
+********************************************************************************
+
+********************************************************************************
+CHUNK PARAMS:
+maxIteration__________: 0
+timeOut_______________: 5000
+throttling____________: 2
+rowsPerPage___________: 1000
+********************************************************************************
+
+CHUNK ACTION: CURRENT [cleanup_trans][][]
+[PHP ERR][E_WARNING] MSG:foreach() argument must be of type array|object, string given [CODE:2|FILE:C:\MAMP\htdocs\illika\dup-installer\src\Core\Deploy\Database\DbCleanup.php|LINE:95]
+CLEAN OPTIONS [illide_options]
+	`option_name` = "duplicator_plugin_data_stats"
+	`option_name` LIKE "\_transient%"
+	`option_name` LIKE "\_site\_transient%"
+DATABASE OPTIONS DELETED [ROWS:   135]
+CHUNK ACTION: CURRENT [cleanup_extra][][]
+CLEANUP EXTRA
+	- SKIP DROP VIEWS
+	- SKIP DROP PROCS
+	- SKIP DROP FUNCS
+CHUNK ACTION: CURRENT [cleanup_packages][][]
+EMPTY PACKAGES TABLE
+CLEAN PACKAGES
+DATABASE PACKAGE DELETED [ROWS:     1]
+CHUNK ACTION: CURRENT [init][][]
+
+EVALUATE TABLE: "illide_actionscheduler_actions"__________________[ROWS:   135][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/Ilika" =================> "C:/MAMP/htdocs/illika"
+	SEARCH[urlnd]  2:"http://localhost:8888" ===========================> "http://localhost"
+	CHUNK ACTION: CURRENT [search_replace][illide_actionscheduler_actions][0]
+
+EVALUATE TABLE: "illide_actionscheduler_claims"___________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_actionscheduler_groups"___________________[ROWS:    14][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/Ilika" =================> "C:/MAMP/htdocs/illika"
+	SEARCH[urlnd]  2:"http://localhost:8888" ===========================> "http://localhost"
+	CHUNK ACTION: CURRENT [search_replace][illide_actionscheduler_groups][0]
+
+EVALUATE TABLE: "illide_actionscheduler_logs"_____________________[ROWS:   353][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/Ilika" =================> "C:/MAMP/htdocs/illika"
+	SEARCH[urlnd]  2:"http://localhost:8888" ===========================> "http://localhost"
+	CHUNK ACTION: CURRENT [search_replace][illide_actionscheduler_logs][0]
+
+EVALUATE TABLE: "illide_cartflows_ca_cart_abandonment"____________[ROWS:     3][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/Ilika" =================> "C:/MAMP/htdocs/illika"
+	SEARCH[urlnd]  2:"http://localhost:8888" ===========================> "http://localhost"
+	CHUNK ACTION: CURRENT [search_replace][illide_cartflows_ca_cart_abandonment][0]
+
+EVALUATE TABLE: "illide_cartflows_ca_email_history"_______________[ROWS:     9][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/Ilika" =================> "C:/MAMP/htdocs/illika"
+	SEARCH[urlnd]  2:"http://localhost:8888" ===========================> "http://localhost"
+	CHUNK ACTION: CURRENT [search_replace][illide_cartflows_ca_email_history][0]
+
+EVALUATE TABLE: "illide_cartflows_ca_email_templates"_____________[ROWS:     3][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/Ilika" =================> "C:/MAMP/htdocs/illika"
+	SEARCH[urlnd]  2:"http://localhost:8888" ===========================> "http://localhost"
+	CHUNK ACTION: CURRENT [search_replace][illide_cartflows_ca_email_templates][0]
+
+EVALUATE TABLE: "illide_cartflows_ca_email_templates_meta"________[ROWS:    27][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/Ilika" =================> "C:/MAMP/htdocs/illika"
+	SEARCH[urlnd]  2:"http://localhost:8888" ===========================> "http://localhost"
+	CHUNK ACTION: CURRENT [search_replace][illide_cartflows_ca_email_templates_meta][0]
+
+EVALUATE TABLE: "illide_commentmeta"______________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_comments"_________________________________[ROWS:     1][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/Ilika" =================> "C:/MAMP/htdocs/illika"
+	SEARCH[urlnd]  2:"http://localhost:8888" ===========================> "http://localhost"
+	CHUNK ACTION: CURRENT [search_replace][illide_comments][0]
+
+EVALUATE TABLE: "illide_duplicator_packages"______________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_e_events"_________________________________[ROWS:    12][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/Ilika" =================> "C:/MAMP/htdocs/illika"
+	SEARCH[urlnd]  2:"http://localhost:8888" ===========================> "http://localhost"
+	CHUNK ACTION: CURRENT [search_replace][illide_e_events][0]
+
+EVALUATE TABLE: "illide_links"____________________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_options"__________________________________[ROWS:   646][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/Ilika" =================> "C:/MAMP/htdocs/illika"
+	SEARCH[urlnd]  2:"http://localhost:8888" ===========================> "http://localhost"
+	CHUNK ACTION: CURRENT [search_replace][illide_options][0]
+
+EVALUATE TABLE: "illide_postmeta"_________________________________[ROWS:  2782][PG:   3][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/Ilika" =================> "C:/MAMP/htdocs/illika"
+	SEARCH[urlnd]  2:"http://localhost:8888" ===========================> "http://localhost"
+	CHUNK ACTION: CURRENT [search_replace][illide_postmeta][0]
+	CHUNK ACTION: CURRENT [search_replace][illide_postmeta][1]
+	CHUNK ACTION: CURRENT [search_replace][illide_postmeta][2]
+
+EVALUATE TABLE: "illide_posts"____________________________________[ROWS:   400][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/Ilika" =================> "C:/MAMP/htdocs/illika"
+	SEARCH[urlnd]  2:"http://localhost:8888" ===========================> "http://localhost"
+	CHUNK ACTION: CURRENT [search_replace][illide_posts][0]
+
+EVALUATE TABLE: "illide_term_relationships"_______________________[ROWS:    54][PG:   1][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_term_taxonomy"____________________________[ROWS:    36][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/Ilika" =================> "C:/MAMP/htdocs/illika"
+	SEARCH[urlnd]  2:"http://localhost:8888" ===========================> "http://localhost"
+	CHUNK ACTION: CURRENT [search_replace][illide_term_taxonomy][0]
+
+EVALUATE TABLE: "illide_termmeta"_________________________________[ROWS:    26][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/Ilika" =================> "C:/MAMP/htdocs/illika"
+	SEARCH[urlnd]  2:"http://localhost:8888" ===========================> "http://localhost"
+	CHUNK ACTION: CURRENT [search_replace][illide_termmeta][0]
+
+EVALUATE TABLE: "illide_terms"____________________________________[ROWS:    36][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/Ilika" =================> "C:/MAMP/htdocs/illika"
+	SEARCH[urlnd]  2:"http://localhost:8888" ===========================> "http://localhost"
+	CHUNK ACTION: CURRENT [search_replace][illide_terms][0]
+
+EVALUATE TABLE: "illide_usermeta"_________________________________[ROWS:    44][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/Ilika" =================> "C:/MAMP/htdocs/illika"
+	SEARCH[urlnd]  2:"http://localhost:8888" ===========================> "http://localhost"
+	CHUNK ACTION: CURRENT [search_replace][illide_usermeta][0]
+
+EVALUATE TABLE: "illide_users"____________________________________[ROWS:     1][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/Ilika" =================> "C:/MAMP/htdocs/illika"
+	SEARCH[urlnd]  2:"http://localhost:8888" ===========================> "http://localhost"
+	CHUNK ACTION: CURRENT [search_replace][illide_users][0]
+
+EVALUATE TABLE: "illide_wc_admin_note_actions"____________________[ROWS:    91][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/Ilika" =================> "C:/MAMP/htdocs/illika"
+	SEARCH[urlnd]  2:"http://localhost:8888" ===========================> "http://localhost"
+	CHUNK ACTION: CURRENT [search_replace][illide_wc_admin_note_actions][0]
+
+EVALUATE TABLE: "illide_wc_admin_notes"___________________________[ROWS:    65][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/Ilika" =================> "C:/MAMP/htdocs/illika"
+	SEARCH[urlnd]  2:"http://localhost:8888" ===========================> "http://localhost"
+	CHUNK ACTION: CURRENT [search_replace][illide_wc_admin_notes][0]
+
+EVALUATE TABLE: "illide_wc_category_lookup"_______________________[ROWS:     4][PG:   1][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_wc_customer_lookup"_______________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_wc_download_log"__________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_wc_order_addresses"_______________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_wc_order_coupon_lookup"___________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_wc_order_operational_data"________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_wc_order_product_lookup"__________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_wc_order_stats"___________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_wc_order_tax_lookup"______________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_wc_orders"________________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_wc_orders_meta"___________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_wc_product_attributes_lookup"_____________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_wc_product_download_directories"__________[ROWS:     2][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/Ilika" =================> "C:/MAMP/htdocs/illika"
+	SEARCH[urlnd]  2:"http://localhost:8888" ===========================> "http://localhost"
+	CHUNK ACTION: CURRENT [search_replace][illide_wc_product_download_directories][0]
+
+EVALUATE TABLE: "illide_wc_product_meta_lookup"___________________[ROWS:    11][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/Ilika" =================> "C:/MAMP/htdocs/illika"
+	SEARCH[urlnd]  2:"http://localhost:8888" ===========================> "http://localhost"
+	CHUNK ACTION: CURRENT [search_replace][illide_wc_product_meta_lookup][0]
+
+EVALUATE TABLE: "illide_wc_rate_limits"___________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_wc_reserved_stock"________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_wc_tax_rate_classes"______________________[ROWS:     2][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/Ilika" =================> "C:/MAMP/htdocs/illika"
+	SEARCH[urlnd]  2:"http://localhost:8888" ===========================> "http://localhost"
+	CHUNK ACTION: CURRENT [search_replace][illide_wc_tax_rate_classes][0]
+
+EVALUATE TABLE: "illide_wc_webhooks"______________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_woocommerce_api_keys"_____________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_woocommerce_attribute_taxonomies"_________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_woocommerce_downloadable_product_permissions"[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_woocommerce_log"__________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_woocommerce_order_itemmeta"_______________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_woocommerce_order_items"__________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_woocommerce_payment_tokenmeta"____________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_woocommerce_payment_tokens"_______________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_woocommerce_sessions"_____________________[ROWS:     3][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/Ilika" =================> "C:/MAMP/htdocs/illika"
+	SEARCH[urlnd]  2:"http://localhost:8888" ===========================> "http://localhost"
+	CHUNK ACTION: CURRENT [search_replace][illide_woocommerce_sessions][0]
+
+EVALUATE TABLE: "illide_woocommerce_shipping_zone_locations"______[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_woocommerce_shipping_zone_methods"________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_woocommerce_shipping_zones"_______________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_woocommerce_tax_rate_locations"___________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_woocommerce_tax_rates"____________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_wpforms_logs"_____________________________[ROWS:     7][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/Ilika" =================> "C:/MAMP/htdocs/illika"
+	SEARCH[urlnd]  2:"http://localhost:8888" ===========================> "http://localhost"
+	CHUNK ACTION: CURRENT [search_replace][illide_wpforms_logs][0]
+
+EVALUATE TABLE: "illide_wpforms_payment_meta"_____________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_wpforms_payments"_________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_wpforms_tasks_meta"_______________________[ROWS:     6][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/Ilika" =================> "C:/MAMP/htdocs/illika"
+	SEARCH[urlnd]  2:"http://localhost:8888" ===========================> "http://localhost"
+	CHUNK ACTION: CURRENT [search_replace][illide_wpforms_tasks_meta][0]
+
+EVALUATE TABLE: "illide_wpmailsmtp_debug_events"__________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "illide_wpmailsmtp_tasks_meta"____________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+--------------------------------------
+SCANNED:	Tables:62 	|	 Rows:4715 	|	 Cells:29705 
+UPDATED:	Tables:6 	|	 Rows:595 	|	 Cells:785 
+ERRORS:		0 
+RUNTIME:	1.777500 sec
+CHUNK ACTION: CURRENT [rem_maintenance][][]
+
+====================================
+REMOVE MAINTENANCE MODE
+====================================
+MAINTENANCE MODE DISABLE
+CHUNK ACTION: CURRENT [config_update][][]
+SET CONFIG FILES
+Retained original entry wpconfig target:C:/MAMP/htdocs/illika/wp-config.php
+New htaccess file created:C:/MAMP/htdocs/illika/.htaccess
+
+====================================
+CONFIGURATION FILE UPDATES
+====================================
+	UPDATE ABSPATH "__DIR__ . '/'"
+	UPDATE DB_NAME ""db_illika_deluxe""
+	UPDATE DB_USER "** OBSCURED **"
+	UPDATE DB_PASSWORD "** OBSCURED **"
+	UPDATE DB_HOST ""localhost""
+	UPDATE DB_CHARSET "utf8mb4"
+	UPDATE DB_COLLATE ""
+	WP CONFIG UPDATE WP_DEBUG "false"
+	
+*** UPDATED WP CONFIG FILE ***
+
+====================================
+HTACCESS UPDATE
+====================================
+
+WEB SERVER CONFIGURATION FILE UPDATED:
+- Preparing .htaccess file with basic setup.
+HTACCESS FILE - Successfully updated the .htaccess file setting.
+
+====================================
+INDEX.PHP UPDATE
+====================================
+INDEX.PHP updated with new blog header "__DIR__ . '/wp-blog-header.php'"
+
+CHUNK ACTION: CURRENT [gen_update][][]
+
+====================================
+GENERAL UPDATES
+====================================
+
+====================================
+MANAGE PLUGINS
+====================================
+CHUNK ACTION: CURRENT [gen_clean][][]
+
+====================================
+GENERAL CLEANUP
+====================================
+RESET ALL USERS SESSION TOKENS
+MIGRATION INFO SET
+CHUNK ACTION: CURRENT [create_admin][][]
+
+====================================
+RESET USERS PASSWORD
+====================================
+CHUNK ACTION: CURRENT [notice_test][][]
+
+====================================
+CHECK FOR INDEX.HTML
+====================================
+NO INDEX.HTML WAS FOUND
+
+====================================
+NOTICES TEST
+====================================
+No General Notices Found
+
+CHUNK ACTION: CURRENT [cleanup_tmp_files][][]
+
+====================================
+CLEANUP TMP FILES
+====================================
+CHUNK ACTION: CURRENT [set_files_perms][][]
+
+====================================
+SET PARAMS PERMISSION
+====================================
+\n SKIP FOLDER PERMISSION AFTER EXTRACTION
+CHUNK ACTION: CURRENT [final_report][][]
+
+====================================
+FINAL REPORT NOTICES
+====================================
+
+STEP-3 COMPLETE @ 01:46:04 - RUNTIME: 2.2606 sec. 
+
+
+AJAX ACTION [webupdate] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [finalpre] START
+AJAX ACTION [finalpre] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [finalafter] START
+AJAX ACTION [finalafter] SUCCESS
+-------------------------
+
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\src\Core\Bootstrap.php:71] RESET TIME
+
+====================================
+FINAL REPORT NOTICES LIST
+====================================
+====================================
+LOG-TIME[C:\MAMP\htdocs\illika\dup-installer\ctrls\ctrl.base.php:227][DELTA:   0.18474]  MESSAGE:END RENDER PAGE
