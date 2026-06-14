@@ -62,3 +62,69 @@ Astra local fonts feature is based on Webfonts Loader by WordPress Themes Team (
 Licensed under MIT ( https://github.com/WPTT/webfont-loader/blob/master/LICENSE )
 
 /* Note: The CSS files are loaded from assets/css/ folder. */
+
+/* Custom home page styling improvements */
+.elementor-1600 .elementor-element.elementor-element-88855a2:not(.elementor-motion-effects-element-type-background),
+.elementor-1600 .elementor-element.elementor-element-88855a2 > .elementor-motion-effects-container > .elementor-motion-effects-layer {
+    background-image:
+        radial-gradient(circle at 18% 18%, rgba(212,175,55,0.16), transparent 24%),
+        linear-gradient(180deg, #141414 0%, #0d0d0d 100%);
+    background-color: #111111;
+}
+
+.elementor-1600 .elementor-heading-title,
+.elementor-1600 .elementor-widget-heading .elementor-heading-title,
+.elementor-95 .elementor-heading-title,
+.elementor-2306 .elementor-heading-title {
+    color: #f6e6c2;
+    text-shadow: 0 18px 40px rgba(0, 0, 0, 0.22);
+}
+
+.elementor-1600 .elementor-widget-text-editor,
+.elementor-1600 .elementor-widget-text-editor p,
+.elementor-95 .elementor-widget-text-editor,
+.elementor-2306 .elementor-widget-text-editor {
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.75;
+}
+
+.elementor-1600 .elementor-button,
+.elementor-95 .elementor-button,
+.elementor-2306 .elementor-button {
+    border-radius: 999px;
+    padding: 16px 38px;
+    background: linear-gradient(135deg, #d4af37 0%, #f4dd92 100%) !important;
+    color: #111111 !important;
+    border: none !important;
+    box-shadow: 0 20px 48px rgba(0, 0, 0, 0.18);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+.elementor-1600 .elementor-button:hover,
+.elementor-95 .elementor-button:hover,
+.elementor-2306 .elementor-button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 26px 58px rgba(0, 0, 0, 0.24);
+    background: linear-gradient(135deg, #e6c750 0%, #f9e7bd 100%) !important;
+}
+
+.elementor-1600 .elementor-widget-image img,
+.elementor-95 .elementor-widget-image img,
+.elementor-2306 .elementor-widget-image img {
+    transition: transform 0.35s ease, filter 0.35s ease;
+}
+
+.elementor-1600 .elementor-widget-image:hover img,
+.elementor-95 .elementor-widget-image:hover img,
+.elementor-2306 .elementor-widget-image:hover img {
+    transform: scale(1.02);
+    filter: saturate(1.08) brightness(1.03);
+}
+
+.elementor-1600 .elementor-divider-separator,
+.elementor-95 .elementor-divider-separator,
+.elementor-2306 .elementor-divider-separator {
+    max-width: 80px;
+    border-color: rgba(212, 175, 55, 0.78);
+}
+

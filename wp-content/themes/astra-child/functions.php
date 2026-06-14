@@ -44,6 +44,20 @@ function ilika_custom_shop_title() {
     }
 }
 
+add_filter( 'astra_page_layout', 'ilika_shop_force_sidebar_layout', 999 );
+
+function ilika_shop_force_sidebar_layout( $layout ) {
+    if ( is_admin() || ! function_exists( 'is_shop' ) ) {
+        return $layout;
+    }
+
+    if ( is_shop() || is_product_taxonomy() ) {
+        return 'left-sidebar';
+    }
+
+    return $layout;
+}
+
 
 function whatsapp_floating_button() {
     ?>
